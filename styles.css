@@ -1,0 +1,284 @@
+
+
+
+.banner img {
+  /*width: 700px;
+  height: 200px;
+  object-fit: cover;  Mantém a proporção cortando excesso se precisar 
+  display: block;
+  margin: left;  Centraliza horizontalmente */
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f5f5f5;
+  color: #333;
+}
+
+
+
+.main-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 40px;
+    background-color: #4b2116; /* cor que você quer */
+    height: 60px; /* altura igual à Shopee */
+}
+
+.logo img {
+    width: 80px; /* tamanho da logo */
+    height: auto;
+}
+
+header .logo {
+    margin-left: -20px; /* ajusta manualmente */
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    background: white; /* barra branca */
+    border-radius: 0px;
+    padding: 4px; /* cria o "respiro" interno */
+    height: 40px;
+    flex: 1;
+}
+
+.search-bar button {
+    background-color: #4b2116; /* laranja Shopee */
+    border: none;
+    width: 36px;
+    height: 32px; /* menor que a barra */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+
+.search-bar input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    padding: 0 8px;
+    height: 100%;
+}
+
+.search-bar button i {
+    color: white;
+    font-size: 16px;
+}
+
+
+
+
+/* BANNER */
+.banner img {
+  width: 100%;
+  display: block;
+}
+
+/* PRODUTOS */
+.products {
+  padding: 20px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.product-card {
+  background: white;
+  border-radius: 8px;
+  padding: 10px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.product-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.price {
+  font-size: 1.2em;
+  color: #551a09;
+  font-weight: bold;
+}
+
+.buy-btn {
+  padding: 10px;
+  border: none;
+  background: #551a09;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.buy-btn:hover {
+  background: #e63e3e;
+}
+
+.image{
+    width: 200px;
+  height: 200px;
+}
+
+.products{
+    text-align: center;
+    color: #551a09;
+}
+
+.location {
+  font-size: 0.8em;
+  color: #777;
+  margin-top: 5px;
+}
+
+.product-card {
+  background: white;
+  border-radius: 8px;
+  padding: 10px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.cart-icon {
+    font-size: 24px; /* tamanho do ícone */
+    margin-left: 20px;
+    color: #ffffff;     /* cor do ícone */
+    cursor: pointer;
+}
+.cart-icon:hover {
+    color:  #58372e; /* cor ao passar o mouse */
+}
+
+.highlight-section {
+  display: flex;
+  gap: 10px; /* Espaço entre carrossel e imagens da direita */
+}
+
+.highlight-left {
+  flex: 2;
+ 
+}
+
+.carousel {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.carousel-track {
+  display: flex;
+  transition: transform 0.5s ease;
+}
+
+.carousel img {
+  width: 100%;
+  height: auto;
+  display: block;
+  flex-shrink: 0;
+}
+
+.highlight-right {
+  flex: 1; /* Imagens da direita ocupam menos */
+  display: flex;
+  flex-direction: column;
+  gap: 10px; /* Espaço entre as imagens */
+}
+.highlight-right img {
+  width: 100%;
+  object-fit: cover; /* Mantém proporção sem distorcer */
+}
+
+.promo-img {
+  width: 50%;
+  border-radius: 8px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 20px auto 0 auto; /* 20px em cima, centralizado */
+  padding: 0 15px;
+}
+
+.add-to-cart-btn {
+  background: linear-gradient(90deg, #7b4a3a, #8f5444); /* degradê marrom quente */
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 4px 10px rgba(123, 74, 58, 0.4);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.add-to-cart-btn:hover {
+  background: linear-gradient(90deg, #9c5b48, #b06550); /* tom mais claro */
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 6px 14px rgba(123, 74, 58, 0.6);
+}
+
+.add-to-cart-btn:active {
+  transform: translateY(0) scale(0.98);
+  box-shadow: 0 3px 8px rgba(123, 74, 58, 0.4);
+}
+
+/* 🔹 Até 600px = Celulares */
+@media (max-width: 600px) {
+  .main-header {
+    flex-direction: row; /* Logo e barra de pesquisa em coluna */
+    height: auto;
+    padding: 10px;
+  }
+
+  .logo img {
+    width: 60px; /* Logo menor */
+    margin-bottom: 10px;
+  }
+
+  .search-bar {
+    width: 50%;
+    height: 35px;
+  }
+
+  .banner img {
+    width: 50%;
+    height: 20px; /* antes era 150px */
+    object-fit: cover;
+  }
+
+  .product-grid {
+     grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .highlight-section {
+    flex-direction: column; /* Carrossel em cima, imagens embaixo */
+  }
+}
+
+
+
+
+
+
